@@ -1,0 +1,11 @@
+[project]
+name = "rocket-delta-v-calculator"
+version = "0.1.0"
+description = "Rocket equation, multi-stage delta-v, Hohmann transfers, orbits and Mars windows in pure Python"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "Lowe Malone"}]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
